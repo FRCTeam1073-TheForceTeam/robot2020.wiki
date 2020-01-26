@@ -1,3 +1,3 @@
-**Welcome to the robot2020 wiki for the FIRST® Robotics Competition Team 1073! **
+*Welcome to the robot2020 wiki for the FIRST® Robotics Competition Team 1073! *
 
 This is the main robot repository for the _INFINITE RECHARGE_ season. The Software subgroup will update this page periodically, adding in roadmaps and current statuses for our projects, updates, software documentation, and step-by-step guides for competition maintenance to build resources and collective knowledge. Together, we rise! 
