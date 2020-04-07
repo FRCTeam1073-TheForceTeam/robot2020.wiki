@@ -2,7 +2,7 @@ Subsystems
 > [Home](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Home)
 
 > [Power Cell Cupola](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/System:-Power-Cell-Cupola)
-> > [Power Cell Cupola](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/System:-Power-Cell-Cupola)
+> > [Turret](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Turret)
 
 > [Drivetrain](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Drivetrain)
 
