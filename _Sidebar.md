@@ -7,12 +7,18 @@ Subsystems
 > > [Flywheel](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Flywheel)
 
 
-> [Drivetrain](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Drivetrain)
+> [Drivetrain and Lift](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Drivetrain)
+
+> [Magazine and Collector]()
+> > [Magazine]()
+> > [Collector]()
 
 > [Other Sensors](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Vision)
 > > [Vision](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Vision)
 > > [Bling]()
 
 > [Shuffleboard](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/ShuffleBoard)
+
+> [References]()
 
 
