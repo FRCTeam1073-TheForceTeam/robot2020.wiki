@@ -1,4 +1,4 @@
-Subsystems
+
 > [Home](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Home)
 
 > [Power Cell Cupola](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/System:-Power-Cell-Cupola)
