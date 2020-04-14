@@ -9,7 +9,7 @@
 
 > [Drivetrain and Lift](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Drivetrain)
 
-> [Magazine and Collector]()
+> [Magazine and Collector](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/System:-Magazine-and-Collector)
 > > [Magazine](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Magazine)
 > > [Collector]()
 
