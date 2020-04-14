@@ -10,7 +10,7 @@
 > [Drivetrain and Lift](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Drivetrain)
 
 > [Magazine and Collector]()
-> > [Magazine]()
+> > [Magazine](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Magazine)
 > > [Collector]()
 
 > [Other Sensors](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Vision)
