@@ -7,7 +7,7 @@
 > > [Flywheel](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Flywheel)
 
 
-> [Drivetrain and Lift](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Drivetrain)
+> [Drivetrain and Lift](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Drivetrain-and-Lift)
 
 > [Magazine and Collector](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/System:-Magazine-and-Collector)
 > > [Magazine](https://github.com/FRCTeam1073-TheForceTeam/robot2020/wiki/Magazine)
