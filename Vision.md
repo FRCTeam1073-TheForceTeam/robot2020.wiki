@@ -1,3 +1,1 @@
-Vision gives the robot eyes now isn't that scary think of a robot with eyes it is watching you spooky
-
-Conclusion: humans are just flesh robots with flesh eyes. DOUBLE SPOOKY.
+There are two parts to the vision system on the Team 1073 2020 Season robot, Snapshot; one using webcams  powered off of the Jetson Nanon microprocessor, and the OpenMV cameras powered through the PDP and Canbus. To sum up their function, the OpenMV cameras were used to do vision processing on the field elements and structues, and the webcams were used as a video stream to aid in driving and operation. 
