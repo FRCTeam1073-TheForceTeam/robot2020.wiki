@@ -1,1 +1,1 @@
-Hood
+The hood mechanism is used to adjust the launch angle of power cells. It is controlled by a REV NEO 550 brushless motor with a magnetic encoder for greater precision. At the start of a match, the hood indexes itself by moving to its lowest position, after which it uses the encoder and closed-loop position control to aim at specific angles. In the code, the hood angle is controlled by setting its angle in radians.
